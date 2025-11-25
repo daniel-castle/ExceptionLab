@@ -5,8 +5,8 @@
  * This file defines the interfaces for custom exceptions,
  * including FileOpenException and ParseException.
  *
- * @author [Your Name Here]
- * @date [Current Date]
+ * @author [Daniel Castillo]
+ * @date [11/24/25]
  * @version 1.0
  */
 
